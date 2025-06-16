@@ -1,0 +1,23 @@
+[project]
+name = "sideloader"
+version = "0.1"
+dependencies = [
+    "dynaconf",   # Config files
+    "click",      # CLI interface
+    "pefile",
+    "jinja2",
+    "requests"
+]
+authors = [
+    { name = "Northwave Cyber Security" },
+]
+description = """Automatically find sideload opportunities and generate DLLs"""
+readme = "README.md"
+license = {file = "LICENSE"}
+keywords = []
+
+[tool.setuptools]
+packages = ["sideloader"]
+
+[project.scripts]
+sideloader = "sideloader.__main__:main"

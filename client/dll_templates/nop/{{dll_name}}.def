@@ -1,0 +1,4 @@
+EXPORTS
+{% for i, entrypoint in entrypoints %}
+    {{entrypoint}} = nop
+{% endfor %}
